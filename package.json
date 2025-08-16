@@ -1,0 +1,16 @@
+{
+  "name": "ethical-hacking",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "wep": "node wep-encryption/index.js"
+  },
+  "keywords": [],
+  "author": "Mike WU",
+  "license": "MIT",
+  "type": "module",
+  "description": "This is a repo to play with any knowledge acquired during self-taught ethical hacking",
+  "dependencies": {
+    "buffer-crc32": "^1.0.0"
+  }
+}
